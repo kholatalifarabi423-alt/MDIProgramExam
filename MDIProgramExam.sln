@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37806.7 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MDIProgramExam", "MDIProgramExam\MDIProgramExam.csproj", "{250B4E73-15A5-4094-BB97-0DB56A9FFF27}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{250B4E73-15A5-4094-BB97-0DB56A9FFF27}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{250B4E73-15A5-4094-BB97-0DB56A9FFF27}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{250B4E73-15A5-4094-BB97-0DB56A9FFF27}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{250B4E73-15A5-4094-BB97-0DB56A9FFF27}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {19B46704-C97B-40E2-9CA3-5D76B3544548}
+	EndGlobalSection
+EndGlobal
